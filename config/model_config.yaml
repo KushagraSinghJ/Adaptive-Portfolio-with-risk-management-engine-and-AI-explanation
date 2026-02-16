@@ -1,0 +1,13 @@
+# Uncomment TFT section to enable deep learning forecasting
+# tft:
+#   hidden_size: 32
+#   lstm_layers: 2
+#   dropout: 0.1
+#   attention_heads: 4
+#   learning_rate: 0.001
+#   hidden_continuous_size: 16
+#   batch_size: 64
+#   max_epochs: 20
+
+regime_detection:
+  n_clusters: 3
